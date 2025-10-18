@@ -4,6 +4,12 @@ Automated segmentation of cell nuclei from microscopy images using a U-Net archi
 
 This project implements both 2D and 3D versions of the U-Net model in PyTorch and trains on microscopy images to predict segmentation masks for nucleus detection.
 
+## Dataset
+
+Source: https://www.kaggle.com/competitions/data-science-bowl-2018
+
+The dataset contains segmented nuclei images across varied conditions — different cell types, magnifications, and imaging modalities. The goal is to detect nuclei to help unlock cures faster by automating cell identification.
+
 ## Method
 
 The U-Net encoder-decoder architecture with skip connections captures both spatial context and fine-grained detail. The model takes microscopy images as input and outputs pixel-wise segmentation masks identifying individual nuclei.
