@@ -14,6 +14,8 @@ The dataset contains segmented nuclei images across varied conditions — differ
 
 The U-Net encoder-decoder architecture with skip connections captures both spatial context and fine-grained detail. The model takes microscopy images as input and outputs pixel-wise segmentation masks identifying individual nuclei.
 
+![U-Net Architecture](images/unet_arch.png)
+
 ## Requirements
 
 - Python 3.6+
